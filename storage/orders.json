@@ -1,0 +1,710 @@
+[
+  {
+    "id": 1,
+    "customer_name": "3333",
+    "phone": "33333",
+    "email": "",
+    "note": "333333",
+    "total": 126700,
+    "status": "В работе",
+    "created_at": "2025-09-25T17:22:56.600Z",
+    "items": [
+      {
+        "id": "STILVA S-150",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA S-120",
+        "name": "STILVA S-120",
+        "price": 34900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA S-180",
+        "name": "STILVA S-180",
+        "price": 49900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "customer_name": "111",
+    "phone": "111",
+    "email": "",
+    "note": "111",
+    "total": 115700,
+    "status": "Новый",
+    "created_at": "2025-09-25T18:02:39.699Z",
+    "items": [
+      {
+        "id": "STILVA S-150",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA S-120",
+        "name": "STILVA S-120",
+        "price": 34900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA C-90 (угловой)",
+        "name": "STILVA C-90 (угловой)",
+        "price": 38900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "customer_name": "111111",
+    "phone": "111111",
+    "email": "",
+    "note": "111111",
+    "total": 115700,
+    "status": "Новый",
+    "created_at": "2025-09-25T19:48:08.987Z",
+    "items": [
+      {
+        "id": "STILVA S-150",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA C-90 (угловой)",
+        "name": "STILVA C-90 (угловой)",
+        "price": 38900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA S-120",
+        "name": "STILVA S-120",
+        "price": 34900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "customer_name": "Тест Клиент",
+    "phone": "111",
+    "email": "",
+    "note": "",
+    "total": 83800,
+    "status": "Новый",
+    "created_at": "2025-09-26T11:30:18.682Z",
+    "items": [
+      {
+        "id": 1,
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "customer_name": "Тест Клиент",
+    "phone": "111",
+    "email": "",
+    "note": "",
+    "total": 83800,
+    "status": "Новый",
+    "created_at": "2025-09-26T11:33:06.881Z",
+    "items": [
+      {
+        "id": 2,
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "customer_name": "Юрий",
+    "phone": "123123123",
+    "email": "olenev333@yandex.ru",
+    "note": "Сделать по-кайфу",
+    "total": 115700,
+    "status": "Новый",
+    "created_at": "2025-09-26T19:36:43.949Z",
+    "items": [
+      {
+        "id": "STILVA S-150",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA S-120",
+        "name": "STILVA S-120",
+        "price": 34900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA C-90 (угловой)",
+        "name": "STILVA C-90 (угловой)",
+        "price": 38900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "customer_name": "7677",
+    "phone": "777",
+    "email": "",
+    "note": "7777",
+    "total": 113700,
+    "status": "Выполнен",
+    "created_at": "2025-09-26T19:51:00.406Z",
+    "items": [
+      {
+        "id": "STILVA S-150",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA S-120",
+        "name": "STILVA S-120",
+        "price": 34900,
+        "qty": 1
+      },
+      {
+        "id": "STILVA M-120 (мобильный)",
+        "name": "STILVA M-120 (мобильный)",
+        "price": 36900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "customer_name": "пппп",
+    "phone": "1111",
+    "email": "",
+    "note": "",
+    "total": 127800,
+    "status": "Новый",
+    "created_at": "2025-09-27T10:10:33.481Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "1",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "3",
+        "name": "180X500X1600",
+        "price": 10500,
+        "qty": 1
+      },
+      {
+        "id": "6",
+        "name": "700Х800Х1000",
+        "price": 14000,
+        "qty": 1
+      },
+      {
+        "id": "5",
+        "name": "555X600X2000",
+        "price": 15000,
+        "qty": 1
+      },
+      {
+        "id": "4",
+        "name": "123123123",
+        "price": 4500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "customer_name": "Юрий",
+    "phone": "123",
+    "email": "",
+    "note": "",
+    "total": 52400,
+    "status": "Новый",
+    "created_at": "2025-09-27T10:43:09.599Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "3",
+        "name": "180X500X1600",
+        "price": 10500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "customer_name": "Юля",
+    "phone": "23456789",
+    "email": "",
+    "note": "",
+    "total": 84900,
+    "status": "Новый",
+    "created_at": "2025-09-27T10:46:44.628Z",
+    "items": [
+      {
+        "id": "7",
+        "name": "500X900X1300",
+        "price": 13000,
+        "qty": 1
+      },
+      {
+        "id": "5",
+        "name": "555X600X2000",
+        "price": 15000,
+        "qty": 2
+      },
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "customer_name": "Юрий",
+    "phone": "111",
+    "email": "",
+    "note": "фывфывфы",
+    "total": 19500,
+    "status": "Новый",
+    "created_at": "2025-09-29T12:11:40.500Z",
+    "items": [
+      {
+        "id": "5",
+        "name": "555X600X2000",
+        "price": 15000,
+        "qty": 1
+      },
+      {
+        "id": "4",
+        "name": "123123123",
+        "price": 4500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "customer_name": "45455",
+    "phone": "454554",
+    "email": "olenev333@yandex.ru",
+    "note": "2323",
+    "total": 41900,
+    "status": "Новый",
+    "created_at": "2025-09-29T14:37:44.852Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "customer_name": "йцйцу",
+    "phone": "1323123",
+    "email": "olenev333@yandex.ru",
+    "note": "вц232ыв",
+    "total": 10500,
+    "status": "Новый",
+    "created_at": "2025-09-29T15:51:33.595Z",
+    "items": [
+      {
+        "id": "8",
+        "name": "400Х500Х200",
+        "price": 10500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "customer_name": "орпорпорп",
+    "phone": "6576765",
+    "email": "",
+    "note": "86886шеенг",
+    "total": 13000,
+    "status": "Новый",
+    "created_at": "2025-09-29T19:00:20.817Z",
+    "items": [
+      {
+        "id": "7",
+        "name": "500X900X1300",
+        "price": 13000,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "customer_name": "312",
+    "phone": "123",
+    "email": "",
+    "note": "123",
+    "total": 321,
+    "status": "Новый",
+    "created_at": "2025-09-29T20:05:24.284Z",
+    "items": [
+      {
+        "id": "10",
+        "name": "321",
+        "price": 321,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "customer_name": "999",
+    "phone": "999",
+    "email": "",
+    "note": "999",
+    "total": 13000,
+    "status": "Новый",
+    "created_at": "2025-09-29T20:25:53.853Z",
+    "items": [
+      {
+        "id": "7",
+        "name": "Стеллаж 500X900X1300",
+        "price": 13000,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "customer_name": "123321",
+    "phone": "123321",
+    "email": "",
+    "note": "",
+    "total": 10500,
+    "status": "Новый",
+    "created_at": "2025-09-30T08:02:03.959Z",
+    "items": [
+      {
+        "id": "8",
+        "name": "400Х500Х200",
+        "price": 10500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "customer_name": "888",
+    "phone": "888",
+    "email": "",
+    "note": "",
+    "total": 27000,
+    "status": "Новый",
+    "created_at": "2025-09-30T08:53:05.779Z",
+    "items": [
+      {
+        "id": "6",
+        "name": "700Х800Х1000",
+        "price": 14000,
+        "qty": 1
+      },
+      {
+        "id": "7",
+        "name": "Стеллаж 500X900X1300",
+        "price": 13000,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "customer_name": "45646",
+    "phone": "4564654",
+    "email": "",
+    "note": "",
+    "total": 19642,
+    "status": "Новый",
+    "created_at": "2025-10-02T16:00:50.111Z",
+    "items": [
+      {
+        "id": "10",
+        "name": "321",
+        "price": 321,
+        "qty": 2
+      },
+      {
+        "id": "9",
+        "name": "800Х700Х2000",
+        "price": 9500,
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "customer_name": "8989",
+    "phone": "8989",
+    "email": "olenev333@yandex.ru",
+    "note": "8989",
+    "total": 41900,
+    "status": "Новый",
+    "created_at": "2025-10-02T17:07:27.755Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "customer_name": "787878",
+    "phone": "7878",
+    "email": "olenev333@yandex.ru78",
+    "note": "7878",
+    "total": 41900,
+    "status": "Новый",
+    "created_at": "2025-10-02T17:49:04.625Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "customer_name": "89078",
+    "phone": "8977",
+    "email": "olenev333@yandex.ru",
+    "note": "675765",
+    "total": 41900,
+    "status": "Новый",
+    "created_at": "2025-10-02T19:56:54.561Z",
+    "items": [
+      {
+        "id": "1",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "customer_name": "65465465",
+    "phone": "5654654654",
+    "email": "olenev333@yandex.ru",
+    "note": "",
+    "total": 54900,
+    "status": "Новый",
+    "created_at": "2025-10-02T20:24:00.911Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "7",
+        "name": "Стеллаж 500X900X1300",
+        "price": 13000,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "customer_name": "6565665",
+    "phone": "65656",
+    "email": "olenev333@yandex.ru78",
+    "note": "65656",
+    "total": 54900,
+    "status": "Новый",
+    "created_at": "2025-10-03T14:11:30.313Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "7",
+        "name": "Стеллаж 500X900X1300",
+        "price": 13000,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "customer_name": "34234",
+    "phone": "234234",
+    "email": "olenev333@yandex.ru",
+    "note": "234234",
+    "total": 52400,
+    "status": "Новый",
+    "created_at": "2025-10-03T15:08:00.173Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      },
+      {
+        "id": "3",
+        "name": "180X500X1600",
+        "price": 10500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "customer_name": "345",
+    "phone": "345",
+    "email": "",
+    "note": "345",
+    "total": 12500,
+    "status": "Новый",
+    "created_at": "2025-10-03T15:13:56.098Z",
+    "items": [
+      {
+        "id": "11",
+        "name": "120X500X2000",
+        "price": 12500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "customer_name": "111",
+    "phone": "111",
+    "email": "",
+    "note": "",
+    "total": 13000,
+    "status": "Новый",
+    "created_at": "2025-10-05T14:53:47.005Z",
+    "items": [
+      {
+        "id": "7",
+        "name": "Стеллаж 500X900X1300",
+        "price": 13000,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "customer_name": "2341234123412342134",
+    "phone": "2134213421341234",
+    "email": "olenev333@yandex.ru782342134234",
+    "note": "",
+    "total": 41900,
+    "status": "Новый",
+    "created_at": "2025-10-05T17:14:21.900Z",
+    "items": [
+      {
+        "id": "1",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "customer_name": "Юля",
+    "phone": "86767688787",
+    "email": "olenev333@yandex.ru",
+    "note": "Побыстрее",
+    "total": 12500,
+    "status": "В работе",
+    "created_at": "2025-10-05T19:06:09.437Z",
+    "items": [
+      {
+        "id": "11",
+        "name": "120X500X2000",
+        "price": 12500,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "customer_name": "Алексей",
+    "phone": "543245345345",
+    "email": "",
+    "note": "Побыстрее",
+    "total": 13321,
+    "status": "Отменен",
+    "created_at": "2025-10-08T15:46:43.987Z",
+    "items": [
+      {
+        "id": "7",
+        "name": "Стеллаж 500X900X1300",
+        "price": 13000,
+        "qty": 1
+      },
+      {
+        "id": "10",
+        "name": "321",
+        "price": 321,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "customer_name": "323232",
+    "phone": "323232",
+    "email": "",
+    "note": "",
+    "total": 41900,
+    "status": "Отменен",
+    "created_at": "2025-10-10T11:48:24.942Z",
+    "items": [
+      {
+        "id": "2",
+        "name": "STILVA S-150",
+        "price": 41900,
+        "qty": 1
+      }
+    ]
+  }
+]
